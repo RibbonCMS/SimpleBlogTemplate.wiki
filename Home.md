@@ -1,1 +1,1 @@
-Welcome to the RibbonCMS_sideF wiki!
+Welcome to the RibbonCMS wiki!
