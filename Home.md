@@ -16,3 +16,4 @@ Welcome to the RibbonCMS wiki!
 - Completely free of charge, including server
 - Anyone can develop and publish sideF
 - Any blog or fixed page can be created
+- Can use own domain / own server
