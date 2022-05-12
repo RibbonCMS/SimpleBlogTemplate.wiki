@@ -2,5 +2,5 @@
 ---
 ## Design Document
 
-- [[Blog_sideF]]
-- [[FixedPages_sideF]]
+- [[Articles]]
+- [[FixedPages]]
