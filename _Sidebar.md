@@ -4,5 +4,5 @@
   - [[Articles]]
   - [[FixedPages]]
 - [[sideF]]
-  - [[Articles]]
-  - [[FixedPages]]
+  - [[index.tsx]]
+  - [[article/[slug].tsx]]
