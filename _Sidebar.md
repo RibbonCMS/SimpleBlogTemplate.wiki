@@ -1,7 +1,6 @@
 [[Home]]
 - [[sideM]]
   - [[Config]]
-  - [[Issues]]
   - [[Articles]]
   - [[FixedPages]]
 - [[sideF]]
