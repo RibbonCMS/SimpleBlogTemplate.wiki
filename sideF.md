@@ -2,5 +2,5 @@
 ---
 ## Design Document
 
-- [[Articles]]
-- [[FixedPages]]
+- [[index.tsx]]
+- [[article/[slug].tsx]]
