@@ -1,4 +1,3 @@
 - [[sideM]]
-- [[sideF]]
 ---
 ## Design Document
