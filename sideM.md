@@ -16,7 +16,7 @@
     - issue deletedで実行するプログラム。記事の削除関数を実行する．
 - `src/article.py`
     - 記事更新プログラム．YAMLフロントマターとMarkdownからなる内容を解析し，`front/contents/article/[slug]/index.md`他画像などを更新する．
-- `src/article_delete.py`
+- `src/delete.py`
     - 記事削除プログラム．Issue idに対応するslugの記事／画像などを削除する．
 - `src/fixed.py`
     - 固定ページの更新プログラム．`fixed/[name]`のissueラベルで起動．YAMLを解析して`front/contents/fixed/[name].json`他画像などを更新する．
