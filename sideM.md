@@ -1,21 +1,6 @@
 - [[Home]]
 ---
-## Design Document
-### Issues Parser
-- [[Issues]]
-
-### Page class
-- [[Config]]
-- [[Articles]]
-- [[FixedPages]]
-
-### Resource downloader
-- [[Resource]]
-- [[Image]]
-
-### OGP generator
-- [[OGP]]
-
+# Design Document
 ## 実装
 ### 構成
 #### ディレクトリ毎の意味分け
@@ -51,8 +36,14 @@
     - 形態素解析器
 - `functions/vectorizer.py`
     - tf-idfなどの文章ベクトル化モデル
-- `functions/downloader.py`
-    - 画像DLや外部記事のDLなどを行う
+- `functions/images.py`
+    - 画像のDLやリサイズなどの関数群．
+- `functions/ogp/dl_ogp.py`
+    - 外部記事OGPのDLを行い，`front/contents/etc/external_ogp.json`を更新する．
+- `functions/ogp/generate_ogp_image.py`
+    - OGP画像を生成する関数．テーマやタイトルなどを引数として受け取りデザインを選択し，画像を保存する．
+- `functions/ogp/design/**.py`
+    - OGP画像を実際に生成する関数．デザインしたPILデータを返す．
 
 
 ### フロー
