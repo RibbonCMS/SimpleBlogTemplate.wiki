@@ -15,3 +15,51 @@
 
 ### OGP generator
 - [[OGP]]
+
+## 実装
+### 構成
+#### ディレクトリ毎の意味分け
+- `(root)/` -> workflowで実行
+- `src/` -> 処理の一連の流れ（1Actionでやるべきことが全部記述されている）
+- `models/` -> オブジェクト指向のモデル．issueやarticleなどの状態を持つ．なるべく疎結合になるように気を付ける．
+- `functions/` -> 関数群．状態を持たず，任意の場所で実行可能．モデル内部でも使用して良い．
+
+#### ソースファイル
+- `closed.py`
+    - issue closedで実行するプログラム。制御ラベルの種類によって`src/*.py`から実行する関数を選ぶ．
+- `deleted.py`
+    - issue deletedで実行するプログラム。記事の削除関数を実行する．
+- `src/article.py`
+    - 記事更新プログラム．YAMLフロントマターとMarkdownからなる内容を解析し，`front/contents/article/[slug]/index.md`他画像などを更新する．
+- `src/article_delete.py`
+    - 記事削除プログラム．Issue idに対応するslugの記事／画像などを削除する．
+- `src/fixed.py`
+    - 固定ページの更新プログラム．`fixed/[name]`のissueラベルで起動．YAMLを解析して`front/contents/fixed/[name].json`他画像などを更新する．
+- `src/config.py`
+    - Configの更新プログラム．`front/contents/etc/config.json`他画像などを更新する．
+- `models/issue.py`
+    - issueを読み取って保持するモデル．issueのみで完結する処理を担当する．
+- `models/article.py`
+    - 記事情報を管理するモデル．articleはissueから作成することも，`contents/article/*`から読み取ることも可能．`article.save()`で保存可能．
+- `models/tags.py`
+    - タグを管理するモデル．`front/contents/etc/tags.json`の情報をアップデートして保存する．
+- `models/config.py`
+    - configを管理するモデル．`front/contents/etc/config.json`の情報をアップデートして保存する．
+- `functions/related.py`
+    - `Article[]`を入力すると記事の関連度を計算して`front/contents/etc/related_articles.json`を更新する．
+- `functions/tokenizer.py`
+    - 形態素解析器
+- `functions/vectorizer.py`
+    - tf-idfなどの文章ベクトル化モデル
+- `functions/downloader.py`
+    - 画像DLや外部記事のDLなどを行う
+
+
+### フロー
+1. Issueの操作を検知。
+    - closed
+    - deleted
+1. workflowが起動．アクションの種類ごとにプログラムを実行。
+1. `closed.py` ⇒ ラベルなどから適切なプログラムを(`src/**`から関数を選択し)実行  
+   `deleted.py` ⇒ 記事の削除プログラム(`src/delete_article.py`)を実行
+1. `src/**`には一連の処理を担うmainプログラムを配置
