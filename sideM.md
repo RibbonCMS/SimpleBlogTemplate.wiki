@@ -51,6 +51,19 @@
 - `function/ogp/design/abstract.py`
     - OGPデザインの抽象クラス
 
+### フロント側ディレクトリ構成
+- `front/contents/article/[slug]/index.md`
+- `front//contents/fixed/[name].json`
+- `front/contents/etc/tags.json`
+- `front/contents/etc/config.json`
+- `front/contents/etc/related_articles.json`
+- `front/contents/etc/external_ogp.json`
+- `front/public/static/images/article/[slug]/[md5].webp`
+- `front/public/static/images/thumbnail/[slug].jpg`
+- `front/public/static/images/fixed/[name]/[field_name].webp`
+- `front/public/static/images/config/[field_name].webp`
+- `front/public/static/favicon.ico`
+
 ### フロー
 1. Issueの操作を検知。
     - closed
