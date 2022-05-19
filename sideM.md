@@ -15,7 +15,7 @@
 - `deleted.py`
     - issue deletedで実行するプログラム。記事の削除関数を実行する．
 - `src/article.py`
-    - 記事更新プログラム．YAMLフロントマターとMarkdownからなる内容を解析し，`front/src/contents/article/[slug]/index.md`他画像などを更新する．
+    - 記事更新プログラム．YAMLフロントマターとMarkdownからなる内容を解析し，`front/src/contents/articles/[slug]/index.md`他画像などを更新する．
 - `src/delete.py`
     - 記事削除プログラム．Issue idに対応するslugの記事／画像などを削除する．
 - `src/fixed.py`
@@ -52,7 +52,7 @@
     - OGPデザインの抽象クラス
 
 ### フロント側ディレクトリ構成
-- `front/src/contents/article/[slug]/index.md`
+- `front/src/contents/articles/[slug]/index.md`
 - `front/src/contents/fixed/[name].json`
 - `front/src/contents/etc/tags.json`
 - `front/src/contents/etc/config.json`
