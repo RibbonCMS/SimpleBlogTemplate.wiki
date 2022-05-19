@@ -42,6 +42,8 @@
     - 画像のDLやリサイズなどの関数群．
 - `functions/yaml_frontmatter.py`
     - issue bodyからのyaml frontmatterの抽出・辞書型として読み込んで返還
+- `functions/utils.py`
+    - 簡単な関数の置き場．`format_time()`とか
 - `functions/ogp/dl_ogp.py`
     - 外部記事OGPのDLを行い，`front/src/contents/etc/external_ogp.json`を更新する．
 - `functions/ogp/generate_ogp_image.py`
