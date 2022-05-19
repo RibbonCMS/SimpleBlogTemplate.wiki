@@ -38,13 +38,14 @@
     - tf-idfなどの文章ベクトル化モデル
 - `functions/images.py`
     - 画像のDLやリサイズなどの関数群．
+- `functions/yaml_frontmatter.py`
+    - issue bodyからのyaml frontmatterの抽出・辞書型として読み込んで返還
 - `functions/ogp/dl_ogp.py`
     - 外部記事OGPのDLを行い，`front/contents/etc/external_ogp.json`を更新する．
 - `functions/ogp/generate_ogp_image.py`
     - OGP画像を生成する関数．テーマやタイトルなどを引数として受け取りデザインを選択し，画像を保存する．
 - `functions/ogp/design/**.py`
     - OGP画像を実際に生成する関数．デザインしたPILデータを返す．
-
 
 ### フロー
 1. Issueの操作を検知。
