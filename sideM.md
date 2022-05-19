@@ -53,7 +53,7 @@
 
 ### フロント側ディレクトリ構成
 - `front/contents/article/[slug]/index.md`
-- `front//contents/fixed/[name].json`
+- `front/contents/fixed/[name].json`
 - `front/contents/etc/tags.json`
 - `front/contents/etc/config.json`
 - `front/contents/etc/related_articles.json`
