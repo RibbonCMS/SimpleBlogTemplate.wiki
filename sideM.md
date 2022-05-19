@@ -44,7 +44,7 @@
     - 外部記事OGPのDLを行い，`front/contents/etc/external_ogp.json`を更新する．
 - `functions/ogp/generate_ogp_image.py`
     - OGP画像を生成する関数．テーマやタイトルなどを引数として受け取りデザインを選択し，画像を保存する．
-- `functions/ogp/design/**.py`
+- `functions/ogp/design/**/__init__.py`
     - OGP画像を実際に生成する関数．デザインしたPILデータを返す．
 
 ### フロー
