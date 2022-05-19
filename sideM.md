@@ -32,8 +32,8 @@
     - configを管理するモデル．`front/contents/etc/config.json`の情報をアップデートして保存する．
 - `functions/related.py`
     - `Article[]`を入力すると記事の関連度を計算して`front/contents/etc/related_articles.json`を更新する．
-- `functions/tokenizer.py`
-    - 形態素解析器
+- `functions/tokenizer/sudachi.py`
+    - 形態素解析器(Sudachi)
 - `functions/vectorizer.py`
     - tf-idfなどの文章ベクトル化モデル
 - `functions/images.py`
