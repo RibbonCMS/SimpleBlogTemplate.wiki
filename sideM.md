@@ -15,25 +15,25 @@
 - `deleted.py`
     - issue deletedで実行するプログラム。記事の削除関数を実行する．
 - `src/article.py`
-    - 記事更新プログラム．YAMLフロントマターとMarkdownからなる内容を解析し，`front/contents/article/[slug]/index.md`他画像などを更新する．
+    - 記事更新プログラム．YAMLフロントマターとMarkdownからなる内容を解析し，`front/src/contents/article/[slug]/index.md`他画像などを更新する．
 - `src/delete.py`
     - 記事削除プログラム．Issue idに対応するslugの記事／画像などを削除する．
 - `src/fixed.py`
-    - 固定ページの更新プログラム．`fixed/[name]`のissueラベルで起動．YAMLを解析して`front/contents/fixed/[name].json`他画像などを更新する．
+    - 固定ページの更新プログラム．`fixed/[name]`のissueラベルで起動．YAMLを解析して`front/src/contents/fixed/[name].json`他画像などを更新する．
 - `src/config.py`
-    - Configの更新プログラム．`front/contents/etc/config.json`他画像などを更新する．
+    - Configの更新プログラム．`front/src/contents/etc/config.json`他画像などを更新する．
 - `models/issue.py`
     - issueを読み取って保持するモデル．issueのみで完結する処理を担当する．
 - `models/article.py`
     - 記事情報を管理するモデル．articleはissueから作成することも，`contents/article/*`から読み取ることも可能．`article.save()`で保存可能．
 - `models/tags.py`
-    - タグを管理するモデル．`front/contents/etc/tags.json`の情報をアップデートして保存する．
+    - タグを管理するモデル．`front/src/contents/etc/tags.json`の情報をアップデートして保存する．
 - `models/config.py`
-    - configを管理するモデル．`front/contents/etc/config.json`の情報をアップデートして保存する．
+    - configを管理するモデル．`front/src/contents/etc/config.json`の情報をアップデートして保存する．
 - `models/consts.py`
     - パスやラベル名などの定数を管理する．テスト／本番で値を変えられる．
 - `functions/related.py`
-    - `Article[]`を入力すると記事の関連度を計算して`front/contents/etc/related_articles.json`を更新する．
+    - `Article[]`を入力すると記事の関連度を計算して`front/src/contents/etc/related_articles.json`を更新する．
 - `functions/tokenizer/sudachi.py`
     - 形態素解析器(Sudachi)
 - `functions/vectorizer/tf_idf.py`
@@ -43,7 +43,7 @@
 - `functions/yaml_frontmatter.py`
     - issue bodyからのyaml frontmatterの抽出・辞書型として読み込んで返還
 - `functions/ogp/dl_ogp.py`
-    - 外部記事OGPのDLを行い，`front/contents/etc/external_ogp.json`を更新する．
+    - 外部記事OGPのDLを行い，`front/src/contents/etc/external_ogp.json`を更新する．
 - `functions/ogp/generate_ogp_image.py`
     - OGP画像を生成する関数．テーマやタイトルなどを引数として受け取りデザインを選択し，画像を保存する．
 - `functions/ogp/design/**/__init__.py`
@@ -52,17 +52,17 @@
     - OGPデザインの抽象クラス
 
 ### フロント側ディレクトリ構成
-- `front/contents/article/[slug]/index.md`
-- `front/contents/fixed/[name].json`
-- `front/contents/etc/tags.json`
-- `front/contents/etc/config.json`
-- `front/contents/etc/related_articles.json`
-- `front/contents/etc/external_ogp.json`
-- `front/public/static/images/article/[slug]/[md5].webp`
-- `front/public/static/images/thumbnail/[slug].jpg`
-- `front/public/static/images/fixed/[name]/[field_name].webp`
-- `front/public/static/images/config/[field_name].webp`
-- `front/public/static/favicon.ico`
+- `front/src/contents/article/[slug]/index.md`
+- `front/src/contents/fixed/[name].json`
+- `front/src/contents/etc/tags.json`
+- `front/src/contents/etc/config.json`
+- `front/src/contents/etc/related_articles.json`
+- `front/src/contents/etc/external_ogp.json`
+- `front/src/public/static/images/article/[slug]/[md5].webp`
+- `front/src/public/static/images/thumbnail/[slug].jpg`
+- `front/src/public/static/images/fixed/[name]/[field_name].webp`
+- `front/src/public/static/images/config/[field_name].webp`
+- `front/src/public/static/favicon.ico`
 
 ### フロー
 1. Issueの操作を検知。
