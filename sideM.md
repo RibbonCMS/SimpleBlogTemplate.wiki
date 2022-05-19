@@ -34,7 +34,7 @@
     - `Article[]`を入力すると記事の関連度を計算して`front/contents/etc/related_articles.json`を更新する．
 - `functions/tokenizer/sudachi.py`
     - 形態素解析器(Sudachi)
-- `functions/vectorizer.py`
+- `functions/vectorizer/tf_idf.py`
     - tf-idfなどの文章ベクトル化モデル
 - `functions/images.py`
     - 画像のDLやリサイズなどの関数群．
