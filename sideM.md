@@ -30,6 +30,8 @@
     - タグを管理するモデル．`front/contents/etc/tags.json`の情報をアップデートして保存する．
 - `models/config.py`
     - configを管理するモデル．`front/contents/etc/config.json`の情報をアップデートして保存する．
+- `models/consts.py`
+    - パスやラベル名などの定数を管理する．テスト／本番で値を変えられる．
 - `functions/related.py`
     - `Article[]`を入力すると記事の関連度を計算して`front/contents/etc/related_articles.json`を更新する．
 - `functions/tokenizer/sudachi.py`
