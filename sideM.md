@@ -54,17 +54,24 @@
     - OGPデザインの抽象クラス
 
 ### フロント側ディレクトリ構成
-- `front/src/contents/articles/[slug]/index.md`
-- `front/src/contents/fixed/[name].json`
-- `front/src/contents/etc/tags.json`
-- `front/src/contents/etc/config.json`
-- `front/src/contents/etc/related_articles.json`
-- `front/src/contents/etc/external_ogp.json`
-- `front/src/public/static/images/articles/[slug]/[md5].webp`
-- `front/src/public/static/images/thumbnail/[slug].jpg`
-- `front/src/public/static/images/fixed/[name]/[field_name].webp`
-- `front/src/public/static/images/config/[field_name].webp`
-- `front/src/public/static/favicon.ico`
+- `front/src/pages/` ページ
+- `front/src/components/` コンポーネント
+- `front/src/lib/` 関数など
+    - `front/src/lib/fs/` jsonなどの読み込み
+    - `front/src/lib/consts.js` basePathなどの定数を管理する．
+- `front/src/contents/`
+    - `front/src/contents/articles/[slug]/index.md` 
+    - `front/src/contents/fixed/[name].json`
+    - `front/src/contents/etc/tags.json`
+    - `front/src/contents/etc/config.json`
+    - `front/src/contents/etc/related_articles.json`
+    - `front/src/contents/etc/external_ogp.json`
+- `front/src/public/static/`
+    - `front/src/public/static/images/articles/[slug]/[md5].webp`
+    - `front/src/public/static/images/thumbnail/[slug].jpg`
+    - `front/src/public/static/images/fixed/[name]/[field_name].webp`
+    - `front/src/public/static/images/config/[field_name].webp`
+    - `front/src/public/static/favicon.ico`
 
 ### フロー
 1. Issueの操作を検知。
