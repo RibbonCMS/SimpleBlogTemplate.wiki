@@ -49,7 +49,7 @@
 - [x] `functions/ogp/generate_ogp_image.py`
     - OGP画像を生成する関数．テーマやタイトルなどを引数として受け取りデザインを選択し，画像を保存する．
 - [ ] `functions/ogp/design/**/__init__.py`
-    - OGP画像を実際に生成する関数．デザインしたPILデータを返す．
+    - OGP画像を実際に生成する関数．デザインしたPILデータを返す．  
       `design/**`は`git submodule`で簡単に追加できるようにする
 - [x] `function/ogp/design/abstract.py`
     - OGPデザインの抽象クラス
