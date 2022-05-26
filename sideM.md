@@ -22,15 +22,15 @@
     - 固定ページの更新プログラム．`fixed/[name]`のissueラベルで起動．YAMLを解析して`front/src/contents/fixed/[name].json`他画像などを更新する．
 - [ ] `src/config.py`
     - Configの更新プログラム．`front/src/contents/etc/config.json`他画像などを更新する．
-- [ ] `models/issue.py`
+- [x] `models/issue.py`
     - issueを読み取って保持するモデル．issueのみで完結する処理を担当する．
-- [ ] `models/article.py`
+- [x] `models/article.py`
     - 記事情報を管理するモデル．articleはissueから作成することも，`contents/article/*`から読み取ることも可能．`article.save()`で保存可能．
 - [ ] `models/tags.py`
     - タグを管理するモデル．`front/src/contents/etc/tags.json`の情報をアップデートして保存する．
 - [ ] `models/config.py`
     - configを管理するモデル．`front/src/contents/etc/config.json`の情報をアップデートして保存する．
-- [ ] `models/consts.py`
+- [x] `models/consts.py`
     - パスやラベル名などの定数を管理する．テスト／本番で値を変えられる．
 - [ ] `functions/related.py`
     - `Article[]`を入力すると記事の関連度を計算して`front/src/contents/etc/related_articles.json`を更新する．
@@ -40,17 +40,17 @@
     - tf-idfなどの文章ベクトル化モデル
 - [ ] `functions/images.py`
     - 画像のDLやリサイズなどの関数群．
-- [ ] `functions/yaml_frontmatter.py`
+- [x] `functions/yaml_frontmatter.py`
     - issue bodyからのyaml frontmatterの抽出・辞書型として読み込んで返還
 - [ ] `functions/utils.py`
     - 簡単な関数の置き場．`format_time()`とか
 - [ ] `functions/ogp/dl_ogp.py`
     - 外部記事OGPのDLを行い，`front/src/contents/etc/external_ogp.json`を更新する．
-- [ ] `functions/ogp/generate_ogp_image.py`
+- [x] `functions/ogp/generate_ogp_image.py`
     - OGP画像を生成する関数．テーマやタイトルなどを引数として受け取りデザインを選択し，画像を保存する．
 - [ ] `functions/ogp/design/**/__init__.py`
     - OGP画像を実際に生成する関数．デザインしたPILデータを返す．
-- [ ] `function/ogp/design/abstract.py`
+- [x] `function/ogp/design/abstract.py`
     - OGPデザインの抽象クラス
 
 ### フロント側ディレクトリ構成
