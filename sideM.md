@@ -53,6 +53,8 @@
       `design/**`は`git submodule`で簡単に追加できるようにする
 - [x] `function/ogp/design/common/abstract.py`
     - OGPデザインの抽象クラス
+- [x] `function/ogp/design/common/__init__.py`
+    - OGP画像生成のための便利な関数
 
 ### フロント側ディレクトリ構成
 - `front/src/pages/` ページ
