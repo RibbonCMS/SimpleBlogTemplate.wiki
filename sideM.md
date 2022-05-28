@@ -51,7 +51,7 @@
 - [ ] `functions/ogp/design/**/__init__.py`
     - OGP画像を実際に生成する関数．デザインしたPILデータを返す．  
       `design/**`は`git submodule`で簡単に追加できるようにする
-- [x] `function/ogp/design/abstract.py`
+- [x] `function/ogp/design/common/abstract.py`
     - OGPデザインの抽象クラス
 
 ### フロント側ディレクトリ構成
