@@ -26,12 +26,12 @@
     - issueを読み取って保持するモデル．issueのみで完結する処理を担当する．
 - [x] `models/article.py`
     - 記事情報を管理するモデル．articleはissueから作成することも，`contents/article/*`から読み取ることも可能．`article.save()`で保存可能．
-- [ ] `models/tags.py`
-    - タグを管理するモデル．`front/src/contents/etc/tags.json`の情報をアップデートして保存する．
 - [ ] `models/config.py`
     - configを管理するモデル．`front/src/contents/etc/config.json`の情報をアップデートして保存する．
 - [x] `models/consts.py`
     - パスやラベル名などの定数を管理する．テスト／本番で値を変えられる．
+- [ ] `functions/tags.py`
+    - タグを管理する．`front/src/contents/etc/tags.json`の情報をアップデートして保存する．
 - [ ] `functions/related.py`
     - `Article[]`を入力すると記事の関連度を計算して`front/src/contents/etc/related_articles.json`を更新する．
 - [ ] `functions/tokenizer/sudachi.py`
