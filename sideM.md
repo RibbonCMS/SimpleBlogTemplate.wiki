@@ -46,7 +46,7 @@
     - URLのパースなどを行う
 - [ ] `functions/utils.py`
     - 簡単な関数の置き場．`format_time()`とか
-- [ ] `functions/ogp/dl_ogp.py`
+- [ ] `functions/ogp/external_ogp.py`
     - 外部記事OGPのDLを行い，`front/src/contents/etc/external_ogp.json`を更新する．
 - [x] `functions/ogp/generate_ogp_image.py`
     - OGP画像を生成する関数．テーマやタイトルなどを引数として受け取りデザインを選択し，画像を保存する．
