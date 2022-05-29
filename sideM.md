@@ -42,6 +42,8 @@
     - 画像のDLやリサイズなどの関数群．
 - [x] `functions/yaml_frontmatter.py`
     - issue bodyからのyaml frontmatterの抽出・辞書型として読み込んで返還
+- [ ] `functions/url.py`
+    - URLのパースなどを行う
 - [ ] `functions/utils.py`
     - 簡単な関数の置き場．`format_time()`とか
 - [ ] `functions/ogp/dl_ogp.py`
