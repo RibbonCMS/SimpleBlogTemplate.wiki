@@ -34,9 +34,9 @@
     - タグを管理する．`front/src/contents/etc/tags.json`の情報をアップデートして保存する．
 - [ ] `functions/related.py`
     - `Article[]`を入力すると記事の関連度を計算して`front/src/contents/etc/related_articles.json`を更新する．
-- [ ] `functions/tokenizer/sudachi.py`
-    - 形態素解析器(Sudachi)
-- [ ] `functions/vectorizer/tf_idf.py`
+- [ ] `functions/tokenizer/**/__init__.py`
+    - 形態素解析器
+- [ ] `functions/vectorizer/**/__init__.py`
     - tf-idfなどの文章ベクトル化モデル
 - [ ] `functions/images.py`
     - 画像のDLやリサイズなどの関数群．
