@@ -32,11 +32,13 @@
     - パスやラベル名などの定数を管理する．テスト／本番で値を変えられる．
 - [ ] `functions/tags.py`
     - タグを管理する．`front/src/contents/etc/tags.json`の情報をアップデートして保存する．
-- [ ] `functions/related.py`
+- [ ] `functions/related/__init__.py`
     - `Article[]`を入力すると記事の関連度を計算して`front/src/contents/etc/related_articles.json`を更新する．
-- [ ] `functions/tokenizer/**/__init__.py`
+- [ ] `functions/related/models/**/__init__.py`
+    - テキストをベクトル化する一連の関数
+- [ ] `functions/related/models/**/tokenizer.py`
     - 形態素解析器
-- [ ] `functions/vectorizer/**/__init__.py`
+- [ ] `functions/related/models/**/vectorizer.py`
     - tf-idfなどの文章ベクトル化モデル
 - [ ] `functions/images.py`
     - 画像のDLやリサイズなどの関数群．
