@@ -73,6 +73,7 @@
     - `front/src/contents/etc/external_ogp.json`
 - `front/src/public/static/`
     - `front/src/public/static/images/articles/[slug]/[md5].webp`
+    - `front/src/public/static/images/external_ogp/[md5].webp`
     - `front/src/public/static/images/thumbnail/[slug].jpg`
     - `front/src/public/static/images/fixed/[name]/[field_name].webp`
     - `front/src/public/static/images/config/[field_name].webp`
