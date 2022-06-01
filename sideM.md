@@ -10,52 +10,54 @@
 - `functions/` -> 関数群．状態を持たず，任意の場所で実行可能．モデル内部でも使用して良い．
 
 #### ソースファイル
-- [ ] `closed.py`
+- [x] `closed.py`
     - issue closedで実行するプログラム。制御ラベルの種類によって`src/*.py`から実行する関数を選ぶ．
 - [ ] `deleted.py`
     - issue deletedで実行するプログラム。記事の削除関数を実行する．
-- [ ] `src/article.py`
+- [x] `src/article.py`
     - 記事更新プログラム．YAMLフロントマターとMarkdownからなる内容を解析し，`front/src/contents/articles/[slug]/index.md`他画像などを更新する．
-- [ ] `src/delete.py`
+- [x] `src/delete.py`
     - 記事削除プログラム．Issue idに対応するslugの記事／画像などを削除する．
 - [ ] `src/fixed.py`
     - 固定ページの更新プログラム．`fixed/[name]`のissueラベルで起動．YAMLを解析して`front/src/contents/fixed/[name].json`他画像などを更新する．
-- [ ] `src/config.py`
+- [x] `src/config.py`
     - Configの更新プログラム．`front/src/contents/etc/config.json`他画像などを更新する．
 - [x] `models/issue.py`
     - issueを読み取って保持するモデル．issueのみで完結する処理を担当する．
 - [x] `models/article.py`
     - 記事情報を管理するモデル．articleはissueから作成することも，`contents/article/*`から読み取ることも可能．`article.save()`で保存可能．
-- [ ] `models/config.py`
+- [x] `models/config.py`
     - configを管理するモデル．`front/src/contents/etc/config.json`の情報をアップデートして保存する．
 - [x] `models/consts.py`
     - パスやラベル名などの定数を管理する．テスト／本番で値を変えられる．
-- [ ] `functions/tags.py`
+- [x] `functions/tags.py`
     - タグを管理する．`front/src/contents/etc/tags.json`の情報をアップデートして保存する．
-- [ ] `functions/related/__init__.py`
+- [ ] `functions/fixed.py`
+    - fixedに関する処理．`front/src/contents/fixed/**.json`とかをアップデートする．
+- [x] `functions/related/__init__.py`
     - `Article[]`を入力すると記事の関連度を計算して`front/src/contents/etc/related_articles.json`を更新する．
-- [ ] `functions/related/models/**/__init__.py`
+- [x] `functions/related/models/**/__init__.py`
     - tf-idfなどの文章ベクトル化モデル
-- [ ] `functions/related/models/**/tokenizer.py`
+- [x] `functions/related/models/**/tokenizer.py`
     - 形態素解析器
-- [ ] `functions/images.py`
+- [x] `functions/images.py`
     - 画像のDLやリサイズなどの関数群．
 - [x] `functions/yaml_frontmatter.py`
     - issue bodyからのyaml frontmatterの抽出・辞書型として読み込んで返還
 - [x] `functions/url.py`
     - URLのパースなどを行う
-- [ ] `functions/utils.py`
+- [x] `functions/utils.py`
     - 簡単な関数の置き場．`format_time()`とか
-- [ ] `functions/ogp/external_ogp.py`
+- [x] `functions/ogp/external_ogp.py`
     - 外部記事OGPのDLを行い，`front/src/contents/etc/external_ogp.json`を更新する．
 - [x] `functions/ogp/generate_ogp_image.py`
     - OGP画像を生成する関数．テーマやタイトルなどを引数として受け取りデザインを選択し，画像を保存する．
-- [ ] `functions/ogp/design/**/__init__.py`
+- [x] `functions/ogp/design/**/__init__.py`
     - OGP画像を実際に生成する関数．デザインしたPILデータを返す．  
       `design/**`は`git submodule`で簡単に追加できるようにする
-- [x] `function/ogp/design/common/abstract.py`
+- [x] `functions/ogp/design/common/abstract.py`
     - OGPデザインの抽象クラス
-- [x] `function/ogp/design/common/__init__.py`
+- [x] `functions/ogp/design/common/__init__.py`
     - OGP画像生成のための便利な関数
 
 ### フロント側ディレクトリ構成
