@@ -30,10 +30,10 @@
     - configを管理するモデル．`front/src/contents/etc/config.json`の情報をアップデートして保存する．
 - [x] `models/consts.py`
     - パスやラベル名などの定数を管理する．テスト／本番で値を変えられる．
+- [ ] `models/fixed.py`
+    - fixedに関する処理．`front/src/contents/fixed/**.json`とかをアップデートする．
 - [x] `functions/tags.py`
     - タグを管理する．`front/src/contents/etc/tags.json`の情報をアップデートして保存する．
-- [ ] `functions/fixed.py`
-    - fixedに関する処理．`front/src/contents/fixed/**.json`とかをアップデートする．
 - [x] `functions/related/__init__.py`
     - `Article[]`を入力すると記事の関連度を計算して`front/src/contents/etc/related_articles.json`を更新する．
 - [x] `functions/related/models/**/__init__.py`
