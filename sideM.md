@@ -65,7 +65,7 @@
 - `front/src/components/` コンポーネント
 - `front/src/lib/` 関数など
     - `front/src/lib/fs/` jsonなどの読み込み
-    - `front/src/lib/consts.js` basePathなどの定数を管理する．
+    - `front/src/lib/consts.ts` basePathなどの定数を管理する．
 - `front/src/contents/`
     - `front/src/contents/articles/[slug]/index.md` 
     - `front/src/contents/fixed/[name].json`
